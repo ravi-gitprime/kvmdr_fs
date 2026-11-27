@@ -1,0 +1,6 @@
+*.o
+*.a
+/mkfs.kvmdr_fs
+/fsck.kvmdr_fs
+/kvmdr_fsd
+/tests/test_core
